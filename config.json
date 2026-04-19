@@ -1,0 +1,22 @@
+{
+  "LISTEN_HOST": "0.0.0.0",
+  "LISTEN_PORT": 40443,
+  "CONNECT_IP": "104.19.229.21",
+  "CONNECT_PORT": 443,
+  "FAKE_SNI": "www.hcaptcha.com",
+  "BYPASS_METHOD": "fragment",
+  "FRAGMENT_STRATEGY": "sni_split",
+  "FRAGMENT_DELAY": 0.1,
+  "USE_TTL_TRICK": false,
+  "FAKE_SNI_METHOD": "prefix_fake",
+  "SCANNER_ENABLED": false,
+  "SCANNER_COUNT": 100,
+  "SCANNER_CONCURRENCY": 16,
+  "SCANNER_TIMEOUT": 4.0,
+  "SCANNER_TEST_DOWNLOAD": false,
+  "SCANNER_RESCAN_INTERVAL": 0,
+  "SCANNER_CACHE": "",
+  "SCANNER_TOP_N": 10,
+  "SCANNER_CUSTOM_RANGES": [],
+  "SNI_DOMAINS": []
+}
